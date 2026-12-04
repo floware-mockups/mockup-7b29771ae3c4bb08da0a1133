@@ -1,0 +1,299 @@
+{
+  "title": "Analisi delle comunicazioni professionali",
+  "description": "Spazio di lavoro per registrare comunicazioni simulate, riepilogarne i contenuti, rilevare scadenze e predisporre bozze da verificare. Non invia messaggi e non acquisisce posta o allegati esterni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "comunicazioni",
+      "title": "Comunicazioni ricevute",
+      "description": "Elenco di comunicazioni di fantasia con sintesi, scadenze e stato della bozza proposta; ogni contenuto è da verificare prima dell’uso.",
+      "metrics": [
+        {
+          "label": "Comunicazioni in esame",
+          "value": "8"
+        },
+        {
+          "label": "Con scadenza indicata",
+          "value": "4"
+        },
+        {
+          "label": "Bozze da verificare",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Riferimento",
+        "Mittente simulato",
+        "Oggetto",
+        "Ricevuta il",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "COM-204",
+          "Unione Vela dei Borghi",
+          "Richiesta di parere su convenzione",
+          "12/05/2026",
+          "22/05/2026",
+          "Da esaminare"
+        ],
+        [
+          "COM-205",
+          "Comune immaginario di Lumo",
+          "Quesito su deliberazione consiliare",
+          "13/05/2026",
+          "25/05/2026",
+          "Bozza da verificare"
+        ],
+        [
+          "COM-206",
+          "Consorzio Nubi dei Servizi",
+          "Richiesta di chiarimento procedurale",
+          "14/05/2026",
+          "28/05/2026",
+          "Da esaminare"
+        ],
+        [
+          "COM-207",
+          "Comune immaginario di Arcola",
+          "Trasmissione di schema di regolamento",
+          "15/05/2026",
+          "30/05/2026",
+          "Bozza da verificare"
+        ],
+        [
+          "COM-208",
+          "Rete Civica Brina",
+          "Richiesta di riscontro su convenzione",
+          "16/05/2026",
+          "26/05/2026",
+          "Da esaminare"
+        ],
+        [
+          "COM-209",
+          "Comune immaginario di Selva Chiara",
+          "Quesito su termini del procedimento",
+          "17/05/2026",
+          "27/05/2026",
+          "Bozza da verificare"
+        ],
+        [
+          "COM-210",
+          "Agenzia fittizia Vela Alta",
+          "Richiesta di coordinamento tra uffici",
+          "18/05/2026",
+          "02/06/2026",
+          "Bozza da verificare"
+        ],
+        [
+          "COM-211",
+          "Comune immaginario di Fontelume",
+          "Invio di osservazioni a uno schema",
+          "19/05/2026",
+          "31/05/2026",
+          "Da esaminare"
+        ]
+      ],
+      "form": [
+        "Riferimento",
+        "Mittente simulato",
+        "Oggetto",
+        "Ricevuta il",
+        "Scadenza",
+        "Stato"
+      ],
+      "files": [
+        "pdf",
+        "export"
+      ]
+    },
+    {
+      "id": "dettaglio-sintesi",
+      "title": "Dettaglio e sintesi",
+      "description": "Esame simulato del contenuto: riepilogo, quesiti individuati e priorità temporale. Le sintesi non sostituiscono la verifica dei documenti originali e delle fonti normative applicabili.",
+      "metrics": [
+        {
+          "label": "Quesiti rilevati",
+          "value": "2"
+        },
+        {
+          "label": "Scadenza prossima",
+          "value": "22/05/2026"
+        },
+        {
+          "label": "Verifica normativa",
+          "value": "Da svolgere"
+        }
+      ],
+      "columns": [
+        "Riferimento",
+        "Sintesi",
+        "Quesiti individuati",
+        "Scadenza",
+        "Priorità"
+      ],
+      "rows": [
+        [
+          "COM-204",
+          "Richiesta di valutazione di una convenzione tra enti fittizi e dei relativi passaggi istruttori.",
+          "Compatibilità dello schema; adempimenti preliminari",
+          "22/05/2026",
+          "Alta"
+        ],
+        [
+          "COM-205",
+          "Richiesta di chiarimenti su un procedimento deliberativo in un caso inventato.",
+          "Passaggi e competenze da verificare",
+          "25/05/2026",
+          "Alta"
+        ],
+        [
+          "COM-206",
+          "Domanda sui documenti necessari per una procedura simulata.",
+          "Elenco documentale e sequenza dei passaggi",
+          "28/05/2026",
+          "Media"
+        ],
+        [
+          "COM-207",
+          "Trasmissione di uno schema regolamentare di fantasia per osservazioni.",
+          "Profili da sottoporre a verifica",
+          "30/05/2026",
+          "Media"
+        ],
+        [
+          "COM-208",
+          "Richiesta di riscontro su una convenzione simulata.",
+          "Termini e soggetto competente",
+          "26/05/2026",
+          "Alta"
+        ],
+        [
+          "COM-209",
+          "Quesito inventato relativo ai termini di conclusione di un procedimento.",
+          "Decorrenza e possibili sospensioni",
+          "27/05/2026",
+          "Alta"
+        ],
+        [
+          "COM-210",
+          "Proposta di coordinamento organizzativo tra uffici fittizi.",
+          "Ruoli e modalità operative",
+          "02/06/2026",
+          "Bassa"
+        ],
+        [
+          "COM-211",
+          "Osservazioni simulate a uno schema in fase di elaborazione.",
+          "Valutazione delle osservazioni ricevute",
+          "31/05/2026",
+          "Media"
+        ]
+      ],
+      "form": [
+        "Riferimento",
+        "Sintesi",
+        "Quesiti individuati",
+        "Scadenza",
+        "Priorità"
+      ],
+      "files": [
+        "pdf",
+        "export"
+      ]
+    },
+    {
+      "id": "bozze-risposta",
+      "title": "Bozze da valutare",
+      "description": "Proposte di testo sintetiche e formali, da controllare rispetto alla comunicazione completa, alla normativa vigente e agli atti pertinenti. Nessun testo viene inviato.",
+      "metrics": [
+        {
+          "label": "Bozze disponibili",
+          "value": "5"
+        },
+        {
+          "label": "Da validare",
+          "value": "5"
+        },
+        {
+          "label": "Invii effettuati",
+          "value": "0"
+        }
+      ],
+      "columns": [
+        "Riferimento",
+        "Tono",
+        "Bozza proposta",
+        "Verifiche necessarie",
+        "Esito revisione"
+      ],
+      "rows": [
+        [
+          "COM-204",
+          "Formale e cordiale",
+          "Gentili, abbiamo preso in esame la richiesta relativa allo schema di convenzione. Si procederà alla verifica dei profili istruttori e della documentazione; seguirà riscontro dopo le verifiche di competenza.",
+          "Controllare schema, atti presupposti e disciplina applicabile",
+          "In attesa"
+        ],
+        [
+          "COM-205",
+          "Formale e cordiale",
+          "Gentili, in merito al quesito, si propone di verificare i passaggi procedurali e le competenze pertinenti prima di formulare un riscontro conclusivo. Sarà cura dell’ufficio comunicare l’esito dell’approfondimento.",
+          "Verificare atti, competenze e normativa vigente",
+          "In attesa"
+        ],
+        [
+          "COM-207",
+          "Formale e cordiale",
+          "Gentili, si conferma la ricezione dello schema trasmesso. Le osservazioni saranno esaminate con riferimento agli atti e alla disciplina applicabile; l’esito sarà comunicato una volta completata la verifica.",
+          "Esaminare schema e quadro normativo aggiornato",
+          "In attesa"
+        ],
+        [
+          "COM-209",
+          "Formale e cordiale",
+          "Gentili, il quesito sui termini è stato ricevuto. Prima di fornire un’indicazione conclusiva occorre verificare la disciplina applicabile, la decorrenza e gli eventuali atti del procedimento.",
+          "Controllare data di avvio, termini e atti del caso",
+          "In attesa"
+        ],
+        [
+          "COM-210",
+          "Formale e cordiale",
+          "Gentili, la proposta di coordinamento è stata ricevuta. Saranno esaminati i profili organizzativi e le competenze degli uffici interessati, prima di condividere eventuali indicazioni operative.",
+          "Verificare assetto organizzativo e responsabilità",
+          "In attesa"
+        ],
+        [
+          "COM-205",
+          "Formale e cordiale",
+          "Gentili, abbiamo preso nota della richiesta. Per un riscontro puntuale è necessario esaminare gli atti richiamati e verificare i passaggi applicabili al caso concreto.",
+          "Richiedere e controllare gli elementi istruttori pertinenti",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Riferimento",
+        "Tono",
+        "Bozza proposta",
+        "Verifiche necessarie",
+        "Esito revisione"
+      ]
+    }
+  ],
+  "layout": "fascicolo",
+  "theme": {
+    "palette": "blu-istituzionale",
+    "fonts": "istituzionale"
+  },
+  "custom": [
+    {
+      "name": "RevisioneAllegati",
+      "title": "Revisione e confronto degli allegati",
+      "description": "Controlli testuali configurabili e confronto manuale tra versioni, senza valutazioni normative automatiche.",
+      "role": "section",
+      "pageId": "comunicazioni",
+      "position": "top"
+    }
+  ]
+}
